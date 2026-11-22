@@ -1,6 +1,7 @@
 # Recall Viewpoint
 
 Source: https://github.com/jamesplotts/recallviewpoint
+Download: https://www.nexusmods.com/railroader/mods/2397 (or the GitHub releases)
 
 A Railroader 0.6 mod. Whenever the camera jumps somewhere, it remembers where you were looking from. **Ctrl+B** takes you back. Press it again to go further back (it remembers the last 20 views).
 
