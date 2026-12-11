@@ -3,6 +3,7 @@
   "version": "__VERSION__",
   "name": "Recall Viewpoint",
   "author": "jamesplotts",
+  "url": "https://github.com/jamesplotts/recallviewpoint",
   "description": "Remembers where the camera was before it jumps somewhere (Follow buttons, Ctrl+click on the map, HotBar shortcuts and the like). Ctrl+B jumps back; press it again to go further back.",
   "assemblies": ["RecallViewpoint.dll"],
   "dependencies": {
