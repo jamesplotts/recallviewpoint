@@ -1,5 +1,7 @@
 # Recall Viewpoint
 
+**Download:** [railroadermods.com/mod/recallviewpoint](https://railroadermods.com/mod/recallviewpoint) (virus-scanned releases), or install and keep it updated with the [Switchyard mod manager](https://github.com/jamesplotts/switchyard).
+
 Source: https://github.com/jamesplotts/recallviewpoint
 Download: https://github.com/jamesplotts/recallviewpoint/releases
 Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=recallviewpoint
